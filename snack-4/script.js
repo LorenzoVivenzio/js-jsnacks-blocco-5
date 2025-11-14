@@ -7,3 +7,10 @@ const posts = [
 
 // Crea un nuovo array coi nomi di tutti gli autori
 // Risultato: ['Marco', 'Luca', 'Fabrizio', 'Enrico']
+
+
+const namePosts = posts.map(function(posts){
+  const {author} = posts;
+  return posts.author
+})
+console.log(namePosts)
